@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciberseguridad - Página Dinámica</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background"></div>
+    <div class="container">
+        <h1><span class="title-gradient">Ciberseguridad</span></h1>
+        <div class="icon-row">
+            <img src="https://cdn-icons-png.flaticon.com/512/3062/3062634.png" alt="Hacker" class="icon" />
+            <img src="https://cdn-icons-png.flaticon.com/512/3062/3062634.png" alt="Hacker" class="icon" />
+        </div>
+        <p id="dynamic-content">La ciberseguridad protege sistemas, redes y datos de ataques digitales. Explora las secciones para aprender más.</p>
+        <div class="buttons">
+            <button onclick="changeContent('definicion')">¿Qué es la ciberseguridad?</button>
+            <button onclick="changeContent('consejos')">Consejos de seguridad</button>
+            <button onclick="changeContent('amenazas')">Principales amenazas</button>
+            <button onclick="changeContent('lenguajes')">Lenguajes de programación</button>
+            <button onclick="changeContent('programas')">Programas para programar</button>
+            <button onclick="changeContent('definiciones')">Definiciones clave</button>
+        </div>
+    </div>
+    <script src="/src/script/script.js"></script>
+</body>
+</html>
